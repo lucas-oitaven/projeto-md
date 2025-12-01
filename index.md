@@ -1,4 +1,4 @@
-# 🌐 **Resumo do curso**		![Edtech Logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuOVYz9q-x-PRy_ODqBsWRJ997MkLIAtr3UaegPcCq7VwVNpX8PmKIQSH226DFj_9HuoI&usqp=CAU)
+# 🌐 **Resumo do curso** ![Edtech Logo](https://user-images.githubusercontent.com/79182711/169671776-68b4e7e4-fba3-47f0-81e8-2854cb862a12.png)
 
 ## 📚 INDICE
 
@@ -43,4 +43,6 @@ Por fim, finalizamos a matéria de introdução às redes e à internet falando 
 ### 🤖 Controle de Versão
 Na matéria de controle de versão, vimos na prática como utilizar a tecnologia GIT para versionamento de repositórios, a importancia do terminal e como utilizar seus comandos, a importancia de saber utilizar o linux mas também as interfaces gráficas como o VSCode e o GitLens. Foi aprendido o conceito de branchs e a importancia de não utilizar a main branch para desenvolvimento, mas preservarla para produção. Por fim, aprendemos como utilizar o repositório remoto (como GitHub) para backup de versionamento e colaboração com outros desenvolvedores.
 
-![To be continued](https://i.pinimg.com/736x/48/2b/f3/482bf329070c311a1be412fa9ad3b806.jpg)
+...
+
+![To be continued](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp6lmCFbpiPfK-AXWRtAk84nheMFaM1AyWHzClazWqpChwc7ljhUHpwB4Lt-41t8dzkPQ&usqp=CAU)
