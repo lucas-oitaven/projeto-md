@@ -1,4 +1,6 @@
-# 🌐 **Resumo do curso** ![Edtech Logo](https://user-images.githubusercontent.com/79182711/169671776-68b4e7e4-fba3-47f0-81e8-2854cb862a12.png)
+![Edtech Logo](https://edtech-uploads.s3.amazonaws.com/userfiles/files/FEEDBACK.jpg)
+
+# 🌐 **Resumo do curso** 
 
 ## 📚 INDICE
 
@@ -46,3 +48,4 @@ Na matéria de controle de versão, vimos na prática como utilizar a tecnologia
 ...
 
 ![To be continued](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp6lmCFbpiPfK-AXWRtAk84nheMFaM1AyWHzClazWqpChwc7ljhUHpwB4Lt-41t8dzkPQ&usqp=CAU)
+
